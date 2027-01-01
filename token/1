@@ -1,0 +1,15 @@
+{
+  "name": "Satoshi Nakamoto",
+  "description": "Captured in a half-body portrait, Satoshi Nakamoto sits facing forward in a bright, cozy living room. Famously connected to the realm of Bitcoin, which first launched in 2009, he wears a casual long-sleeved shirt adorned with the iconic cryptocurrency logo. Bathed in soft daytime light, the calm domestic setting creates a relaxed, grounded atmosphere, contrasting his quiet, everyday appearance with his monumental impact on the world of digital finance.",
+  "external_url": "https://world-topics.github.io/worldcharacters",
+  "image": "https://storage.10001mb.com/collection/worldcharacters/token/1.png",
+  "attributes": [
+    { "trait_type": "Character", "value": "Male" },
+    { "trait_type": "Category", "value": "Cryptoeconomy" },
+    { "trait_type": "Type", "value": "Bitcoin" },
+    { "trait_type": "Launch", "value": 2009 },
+    { "trait_type": "Space", "value": "Living Room" },
+    { "trait_type": "Time", "value": "Day" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1796686275 }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Rene Reinsberg",
+  "description": "Captured in a half-body portrait, Rene Reinsberg sits facing forward in a bright, cozy home office. Famously connected to the realm of Celo, which first launched in 2020, he wears a casual long-sleeved shirt adorned with the iconic cryptocurrency logo. Bathed in soft daytime light, the calm domestic setting creates a relaxed, grounded atmosphere, contrasting his quiet, everyday appearance with his monumental impact on the world of digital finance.",
+  "external_url": "https://world-topics.github.io/worldcharacters",
+  "image": "https://storage.10001mb.com/collection/worldcharacters/token/3.png",
+  "attributes": [
+    { "trait_type": "Character", "value": "Male" },
+    { "trait_type": "Category", "value": "Cryptoeconomy" },
+    { "trait_type": "Type", "value": "Celo" },
+    { "trait_type": "Launch", "value": 2020 },
+    { "trait_type": "Space", "value": "Home Office" },
+    { "trait_type": "Time", "value": "Day" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1796726073 }
+  ]
+}

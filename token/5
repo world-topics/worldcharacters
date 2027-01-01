@@ -1,0 +1,15 @@
+{
+  "name": "Kathleen Breitman",
+  "description": "Captured in a half-body portrait, Kathleen Breitman sits facing forward in a dusky, cozy dining room. Famously connected to the realm of Tezos, which first launched in 2018, she wears a casual long-sleeved shirt adorned with the iconic cryptocurrency logo. Shrouded in dim nighttime shadows, the calm domestic setting creates a relaxed, grounded atmosphere, contrasting her quiet, everyday appearance with her monumental impact on the world of digital finance.",
+  "external_url": "https://world-topics.github.io/worldcharacters",
+  "image": "https://storage.10001mb.com/collection/worldcharacters/token/5.png",
+  "attributes": [
+    { "trait_type": "Character", "value": "Female" },
+    { "trait_type": "Category", "value": "Cryptoeconomy" },
+    { "trait_type": "Type", "value": "Tezos" },
+    { "trait_type": "Launch", "value": 2018 },
+    { "trait_type": "Space", "value": "Dining Room" },
+    { "trait_type": "Time", "value": "Night" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1796742647 }
+  ]
+}

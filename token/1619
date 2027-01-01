@@ -1,0 +1,15 @@
+{
+  "name": "Mystery Person",
+  "description": "Captured in a half-body portrait, Mystery Person sits facing forward in a dusky, cozy laboratory. Famously connected to the realm of Unknown, which first launched in 2026, he wears a casual hooded sweatshirt adorned with the unknown cryptocurrency logo. Shrouded in dim nighttime shadows, the calm domestic setting creates a relaxed, grounded atmosphere, contrasting his quiet, everyday appearance with his monumental impact on the world of digital finance.",
+  "external_url": "https://world-topics.github.io/worldcharacters",
+  "image": "https://storage.10001mb.com/collection/worldcharacters/token/0.png",
+  "attributes": [
+    { "trait_type": "Character", "value": "Male" },
+    { "trait_type": "Category", "value": "Cryptoeconomy" },
+    { "trait_type": "Type", "value": "Unknown" },
+    { "trait_type": "Launch", "value": 2026 },
+    { "trait_type": "Space", "value": "Laboratory" },
+    { "trait_type": "Time", "value": "Night" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1797515967 }
+  ]
+}

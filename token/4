@@ -1,0 +1,15 @@
+{
+  "name": "Tavonia Evans",
+  "description": "Captured in a half-body portrait, Tavonia Evans sits facing forward in a bright, cozy laundry room. Famously connected to the realm of Guapcoin, which first launched in 2017, she wears a casual long-sleeved shirt adorned with the iconic cryptocurrency logo. Bathed in soft daytime light, the calm domestic setting creates a relaxed, grounded atmosphere, contrasting her quiet, everyday appearance with her monumental impact on the world of digital finance.",
+  "external_url": "https://world-topics.github.io/worldcharacters",
+  "image": "https://storage.10001mb.com/collection/worldcharacters/token/4.png",
+  "attributes": [
+    { "trait_type": "Character", "value": "Female" },
+    { "trait_type": "Category", "value": "Cryptoeconomy" },
+    { "trait_type": "Type", "value": "Guapcoin" },
+    { "trait_type": "Launch", "value": 2017 },
+    { "trait_type": "Space", "value": "Laundry Room" },
+    { "trait_type": "Time", "value": "Day" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1796732800 }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Vitalik Buterin",
+  "description": "Captured in a half-body portrait, Vitalik Buterin sits facing forward in a dusky, cozy kitchen. Famously connected to the realm of Ethereum, which first launched in 2015, he wears a casual long-sleeved shirt adorned with the iconic cryptocurrency logo. Shrouded in dim nighttime shadows, the calm domestic setting creates a relaxed, grounded atmosphere, contrasting his quiet, everyday appearance with his monumental impact on the world of digital finance.",
+  "external_url": "https://world-topics.github.io/worldcharacters",
+  "image": "https://storage.10001mb.com/collection/worldcharacters/token/2.png",
+  "attributes": [
+    { "trait_type": "Character", "value": "Male" },
+    { "trait_type": "Category", "value": "Cryptoeconomy" },
+    { "trait_type": "Type", "value": "Ethereum" },
+    { "trait_type": "Launch", "value": 2015 },
+    { "trait_type": "Space", "value": "Kitchen" },
+    { "trait_type": "Time", "value": "Night" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1796691375 }
+  ]
+}
